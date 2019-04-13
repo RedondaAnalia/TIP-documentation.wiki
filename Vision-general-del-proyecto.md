@@ -10,12 +10,11 @@ Centralizar información de una mascota para su mejor cuidado y atención.
 ### Veterinarios
 Un veterinario se registra en la aplicación bajo el rol de VETERINARIO, ello le da permisos para poder ver y cargar historias clínicas. Establece calendario de vacunación de la mascota.
 ### Usuario
-Un usuario cualquiera entra a la aplicación(ya sea porque vio la publicación en una red social o porque el comentaron que esta pagina existía) en busca de una obra. Escribe el titulo de la obra en el buscador, la aplicación devuelve una serie de obras que son el resultado de su búsqueda, va a los detalles de la obra que buscaba y busca el contacto con el publicador(sea email, facebook o numero de teléfono). Una vez que tiene el contacto con el publicador se comunica para coordinar la entrega de la entrada.
-El usuario después de ver la obra entra a la aplicación, busca la obra que ya vio y la califica de acuerdo a su gusto, al calificar la obra se genera un registro con todas la obras calificados/vistas por el usuario. Una vez que califico elige compartir su calificación en una red social para recomendar esa obra.
-### Actor
-Un actor entra a la aplicación y busca una clase para tomar en el buscador. La aplicación devuelve una cantidad de resultados posibles. El actor entra a los detalles de la clase y busca el contacto con el publicador(sea email, facebook o numero de telefono). Una vez que tiene el contacto con el publicador se comunica para coordinar cuando empieza la clase.
-El mismo circuito para buscar un seminario.
+Un usuario cualquiera entra a la aplicación(ya sea porque vio la publicación en una red social o porque el comentaron que esta pagina existía) .
+//TODO FIXME
+
 ## Circuito manual
+//todo fixme
 La aplicación no se encarga de vender entrada para las obras, solo hace de comunicador entre teatro y espectador.
 La aplicación no se encarga de inscribir a los actores a las clases, solo hace de comunicador entre teatro y actor.
 La aplicación no se encarga de inscribir a los actores a los seminarios, solo hace de comunicador entre teatro y actor.
@@ -23,6 +22,7 @@ La aplicación no define los criterios de búsqueda.
 La aplicación no publica en ninguna cuenta de una red social sin el consentimiento del usuario
 El criterio de calificación lo define el usuario al calificar la obra.
 ## Casos de Uso principales
+//todo fixme
 Publicar una obra de teatro
 El usuario director del teatro se logea en la pagina
 Hace click en el botón "publicar una obra"
