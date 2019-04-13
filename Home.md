@@ -1,6 +1,6 @@
 # PET HEROES
 
-##¿Qué es Pet Heroes?
+## ¿Qué es Pet Heroes?
 Pet Heroes es una aplicación para el buen cuidado de tu mascota.
 
 ## Motivación
