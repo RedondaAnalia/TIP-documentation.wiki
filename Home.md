@@ -11,6 +11,6 @@ Centralizar información de una mascota para su mejor cuidado y atención.
 ## Visión General del proyecto
 mas información [aquí](https://github.com/RedondaAnalia/TIP-documentation/wiki/Vision-general-del-proyecto)
 ## ¿Cómo instalar el entorno?
-mas información [aquí](https://github.com/RedondaAnalia/TIP-documentation/wiki/%C2%BFC%C3%B3mo-instalar-el-entorno)
+mas información [aquí](https://github.com/RedondaAnalia/TIP-documentation/wiki/%C2%BFC%C3%B3mo-instalar-el-entorno%3F)
 ## Link a trello
 [Trello](https://trello.com/b/0I2U0rdd/pet-heroes-grupo-10)
