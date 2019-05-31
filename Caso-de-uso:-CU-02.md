@@ -20,9 +20,9 @@ Usuario autenticado (CU-01).
 
 ## Resumen
 
-    -ID: CU-02
-    -Nombre: Dar de alta una mascota en la app.
-    -Objetivo: Registrar una nueva mascota en el sistema.
-    -Actores: Usuario autenticado (CU-01).
-    -Condiciones iniciales: El usuario debe estar autenticado y con una sesión abierta en el sistema.
-    -Condiciones finales: El usuario consigue registrar una mascota en el sistema.
+* **ID:** CU-02
+* **Nombre:** Dar de alta una mascota en la app.
+* **Objetivo:** Registrar una nueva mascota en el sistema.
+* **Actores:** Usuario autenticado (CU-01).
+* **Condiciones iniciales:** El usuario debe estar autenticado y con una sesión abierta en el sistema.
+* **Condiciones finales:** El usuario consigue registrar una mascota en el sistema.
