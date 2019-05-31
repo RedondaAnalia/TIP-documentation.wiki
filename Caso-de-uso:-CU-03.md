@@ -7,11 +7,11 @@ Usuario autenticado (CU-01).
 
 ## Secuencia de interacciones entre los actores y el sistema
 
-    1. El usuario selecciona la mascota a la cual quiere cambiarle la foto.
-    2. El usuario clickea sobre la foto actual de esa mascota, selecciona la foto por la cual desea cambiarla. 
-    3. El usuario confirma la foto por la que va a reemplazar la actual.
-    4. El sistema cargar la nueva foto y refresca la foto de la mascota por la nueva.
-    5. El usuario ve en el perfil de su mascota, la foto nueva que seleccionó.
+1. El usuario selecciona la mascota a la cual quiere cambiarle la foto.
+2. El usuario clickea sobre la foto actual de esa mascota, selecciona la foto por la cual desea cambiarla. 
+3. El usuario confirma la foto por la que va a reemplazar la actual.
+4. El sistema cargar la nueva foto y refresca la foto de la mascota por la nueva.
+5. El usuario ve en el perfil de su mascota, la foto nueva que seleccionó.
 
 ## Extensiones / Flujos secundarios
 
