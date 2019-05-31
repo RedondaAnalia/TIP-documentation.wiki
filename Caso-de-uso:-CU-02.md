@@ -1,4 +1,4 @@
-# Caso de uso: CU-02 Dar de alta una mascota en la app
+# Caso de uso: CU-02 Dar de alta una mascota
 
 ## Descripción del escenario
 Un usuario del sistema con una sesión abierta en el mismo desea modificar los datos de una obra social.
@@ -21,7 +21,7 @@ Usuario autenticado (CU-01).
 ## Resumen
 
 * **ID:** CU-02
-* **Nombre:** Dar de alta una mascota en la app.
+* **Nombre:** Dar de alta una mascota.
 * **Objetivo:** Registrar una nueva mascota en el sistema.
 * **Actores:** Usuario autenticado (CU-01).
 * **Condiciones iniciales:** El usuario debe estar autenticado y con una sesión abierta en el sistema.
