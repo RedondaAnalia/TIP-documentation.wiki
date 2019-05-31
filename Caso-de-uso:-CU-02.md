@@ -1,7 +1,7 @@
 # Caso de uso: CU-02 Dar de alta una mascota
 
 ## Descripción del escenario
-Un usuario del sistema con una sesión abierta en el mismo desea modificar los datos de una obra social.
+Un usuario del sistema con una sesión abierta en el mismo desea dar de alta una nueva mascota.
 
 ## Actores
 Usuario autenticado (CU-01).
