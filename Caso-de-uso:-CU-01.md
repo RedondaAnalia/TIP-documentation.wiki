@@ -24,4 +24,5 @@ Usuario autenticado (ACT-02).
 * **Condiciones iniciales:** El usuario debe estar registrado previamente en el sistema.
 * **Condiciones finales:**	El usuario consigue autenticarse para hacer uso de los servicios.
 
+![CU-01](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/cu1.jpg)
 
