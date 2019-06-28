@@ -26,4 +26,5 @@ Se utiliza arquitectura BackEnd-FrontEnd.
 * **Persistencia:** Se persisten los datos en MongoDB
 
 ### Diagrama de Casos de Uso
-(completar)
+
+![Caso de uso Entrega 1](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/cu2.jpg)
