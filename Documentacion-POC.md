@@ -22,6 +22,8 @@ FrontEnd - BackEnd
 **Backend:** Se desarrollo una aplicación utilizando Node.js. La misma otorga servicios via API en http://localhost:3000/
 **Servicios API:**
 
+
+
 |   Method   |    URL         |    Body      |  
 |:----------:|:----------:    | :----------: | 
 |    GET     | pets/{id}      |     --       | 
@@ -31,5 +33,8 @@ FrontEnd - BackEnd
 
 **Persistencia:** Se persisten datos en MongoDB.
 
+
+### Casos de uso
+![Caso de uso POC](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/cu1.jpg)
 
 
