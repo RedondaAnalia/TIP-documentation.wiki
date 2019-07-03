@@ -6,4 +6,4 @@ Por empezar se diferencian dos roles en la app: VETERINARIO Y USUARIO. Se incorp
 
 ### Diagrama de Casos de Uso
 
-![Caso de uso Entrega 1](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/cu2.jpg)
+![Caso de uso Entrega 1](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+1.png)
