@@ -6,6 +6,8 @@
 * El usuario puede buscar usuarios para agregarlos como amigos
 * Mejoras en la búsqueda de usuarios para el veterinario
 
+###Arquitectura
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Sprint+4.png)
 
 ### Diagrama de Casos de Uso
 
