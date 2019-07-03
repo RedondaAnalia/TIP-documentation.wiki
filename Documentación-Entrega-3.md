@@ -11,4 +11,4 @@
 
 
 ### Diagrama de Casos de Uso
-![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+1.png)
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+3.png)
