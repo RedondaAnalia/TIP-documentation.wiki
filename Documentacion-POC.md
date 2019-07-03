@@ -37,6 +37,6 @@ FrontEnd - BackEnd
 
 
 ### Casos de uso
-![Caso de uso POC](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-POC.png)
+![Caso de uso POC](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba+de+concepto.png)
 
 
