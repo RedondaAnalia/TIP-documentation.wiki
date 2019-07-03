@@ -6,4 +6,4 @@ En esta entrega trabaja a la par con el back y el front.
 
 ### Diagrama de Casos de Uso
 
-![Caso de uso Entrega 2](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/cu4.jpg)
+![Caso de uso Entrega 2](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+2.png)
