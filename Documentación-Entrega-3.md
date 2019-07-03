@@ -8,7 +8,8 @@
 ### Codigo
 
 * Se agregan bateria de test end-to-end en backend
-
+###Arquitectura
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Sprint+3.png)
 
 ### Diagrama de Casos de Uso
 ![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+3.png)
