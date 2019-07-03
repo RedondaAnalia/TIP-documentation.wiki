@@ -35,6 +35,6 @@ FrontEnd - BackEnd
 
 
 ### Casos de uso
-![Caso de uso POC](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/cu1.jpg)
+![Caso de uso POC](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-POC.png)
 
 
