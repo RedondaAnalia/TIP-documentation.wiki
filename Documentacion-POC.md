@@ -17,6 +17,8 @@ Para la prueba de concepto se levantara una app local en un browser donde se pue
 ### Arquitectura
 FrontEnd - BackEnd
 
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba+de+concepto.png)
+
 ### Tecnologias utilizadas
 **Frontend:** Se desarrollo una aplicación utilizando Angular 5, Bootstrap y Express para el servidor web.
 **Backend:** Se desarrollo una aplicación utilizando Node.js. La misma otorga servicios via API en http://localhost:3000/
