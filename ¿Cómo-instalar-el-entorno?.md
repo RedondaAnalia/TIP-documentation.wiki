@@ -1,9 +1,15 @@
+# PET-HEROES (Front-End)
+## Requisitos
+
+- [NodeJS](https://nodejs.org/es/)
+
 # PET-HEROES (Back-End)
 
 ## Requisitos
 
 - [NodeJS](https://nodejs.org/es/)
 - [MongoDb](https://www.mongodb.com/)
+- [Neo4J](https://neo4j.com/)
 
 
 ## Documentacion del proyecto
@@ -23,12 +29,22 @@ dentro de esa carpeta en la terminal correr las siguientes instrucciones
 ```
 npm install
 ```
-que instalara todas las dependencias y luego recomendamos instalar
+que instalara todas las dependencias necesarias.
+
+NO TE OLVIDES DE ACTUALIZAR LAS VARIABLES DE ENTORNO
+
+### Micro-servicios
+
+El back-end requiere un micro-servicio para el manejo de amistades, el cual se encuentra en otro repositorio.
+Para descargarlo debemos hacer lo siguiente:
 
 ```
-npm install -g nodemon
+git clone https://github.com/wisaku/TIP-friendship.git
 ```
-para iniciar el servidor
+Y instalar las dependencias necesrias con:
 ```
-nodemon index
+npm install
 ```
+
+
+
