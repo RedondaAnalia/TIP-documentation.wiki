@@ -1,9 +1,4 @@
-# PET-HEROES (Front-End)
-## Requisitos
-
-- [NodeJS](https://nodejs.org/es/)
-
-# PET-HEROES (Back-End)
+# PET-HEROES
 
 ## Requisitos
 
@@ -32,6 +27,11 @@ npm install
 que instalara todas las dependencias necesarias.
 
 NO TE OLVIDES DE ACTUALIZAR LAS VARIABLES DE ENTORNO
+
+Una vez instalado y configurado todo puedes levantar el servicio haciendo:
+```
+npm start
+```
 
 ### Micro-servicios
 
