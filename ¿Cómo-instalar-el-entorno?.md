@@ -11,7 +11,23 @@
 
 [Github](https://github.com/RedondaAnalia/TIP-documentation.git)
 
-### Instalación
+### Front-End (Web)
+
+El servicio web se instala haciendo: 
+```
+git clone https://github.com/RedondaAnalia/TIP-front.git
+```
+Y instalar las dependencias necesarias con:
+```
+npm install
+```
+Una vez instalado y configurado todo puedes levantar el servicio haciendo:
+```
+ng serve
+```
+
+
+### Back-End
 
 Para descargarse el proyecto solo se debe...
 
@@ -45,6 +61,7 @@ Y instalar las dependencias necesrias con:
 ```
 npm install
 ```
-
-
-
+Una vez instalado y configurado todo puedes levantar el servicio haciendo:
+```
+npm start
+```
