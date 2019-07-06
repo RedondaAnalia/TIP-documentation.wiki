@@ -6,11 +6,6 @@
 - [MongoDb](https://www.mongodb.com/)
 - [Neo4J](https://neo4j.com/)
 
-
-## Documentacion del proyecto
-
-[Github](https://github.com/RedondaAnalia/TIP-documentation.git)
-
 ### Front-End (Web)
 
 El servicio web se instala haciendo: 
