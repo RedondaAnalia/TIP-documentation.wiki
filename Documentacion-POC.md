@@ -14,7 +14,7 @@ El vaterinario elije una vacuna y hace click en aplicar, la vacuna se aplica y s
 ***
 
 ## Caso de uso
-![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-POC.png)
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-POC_ver_a.png)
 
 ### Buscar mascota
 El veterinario puede buscar una mascota ingresando su ID
@@ -27,4 +27,6 @@ El veterinario puede aplicar una vacuna con la fecha la fecha actual de aplicaci
 
 ### Arquitectura
 
-![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-POC_ver_a.png)
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba%2Bde%2Bconcepto1.png)
+
+
