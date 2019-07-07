@@ -26,10 +26,9 @@ El veterinario puede aplicar una vacuna con la fecha la fecha actual de aplicaci
 ***
 
 ## Arquitectura
-
-![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba%2Bde%2Bconcepto1.png)
-
 El proyecto esta dividido en Back-end y Front-end. 
 Desde el back-end se uso node, express y una base de datos MongoDB. Desde el front-end se uso Type-Script y angular.
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba%2Bde%2Bconcepto1.png)
+
 
 
