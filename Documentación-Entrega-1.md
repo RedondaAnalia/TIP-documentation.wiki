@@ -22,6 +22,6 @@ Se mejora la búsqueda de las mascotas existente por parte del veterinario. El v
 El veterinario puede crear historias clínicas de una mascota, donde se detalla un titulo y el diagnostica.
 
 ## Arquitectura
-En Front-End se agregan librerías Bootstrap y Angular material para el diseño de la aplicación web. Se agrega integración continua con Travis y se sube a producción por medio de  Heroku
+En Front-End se agregan librerías Bootstrap y Angular material para el diseño de la aplicación web. Se agrega integración continua con Travis y se sube a producción por medio de Heroku.
 En Back-End Se agrega integración continua con Travis y Sube a producción en Heroku. Se sube a la nube la base de datos MongoDB
 ![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Sprint+1.png)
