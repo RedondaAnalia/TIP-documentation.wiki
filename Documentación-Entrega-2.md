@@ -17,4 +17,6 @@ El usuario puede cambiar la foto de perfil de su mascota por alguna que tenga en
 ![Caso de uso Entrega 2](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+2.png)
 
 ## Arquitectura
+En el Front-End se migro a una unica herramienta de diseño de aplicaciones, pasando de tener Bootstrap y Angular Material a solo tener Angular Material
+En Back-End se agrego un servicio de almacenamiento el cual guarda las imagenes de usuario y mascotas en Amazon S3.
 ![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Sprint+2.png)
