@@ -27,4 +27,4 @@ El veterinario puede aplicar una vacuna con la fecha la fecha actual de aplicaci
 
 ### Arquitectura
 
-![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba%2Bde%2Bconcepto1.png)
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-POC_ver_a.png)
