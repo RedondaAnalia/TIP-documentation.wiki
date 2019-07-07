@@ -6,6 +6,7 @@ Por empezar se diferencian dos roles en la app: VETERINARIO Y USUARIO. Se incorp
 ## Arquitectura
 ![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Sprint+1.png)
 ## Casos de Uso
+![Caso de uso Entrega 1](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+1+-+Rev+A.png)
 ### Ver historia clinica
 El usuario puede ver historias clínicas.
 ### Ver Mascotas
@@ -20,4 +21,3 @@ El veterinario puede crear aplicaciones para diagramar el calendario académico 
 Se mejora la búsqueda de las mascotas existente por parte del veterinario. El veterinario ingresa el mail del usuario que lo lleva a una pantalla donde elige la mascota de una lista donde se encuentran todas las mascotas del usuario ingresado
 ### Alta historia clinica
 El veterinario puede crear historias clínicas de una mascota, donde se detalla un titulo y el diagnostica.
-![Caso de uso Entrega 1](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+1.png)
