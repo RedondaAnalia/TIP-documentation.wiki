@@ -13,6 +13,12 @@ El vaterinario elije una vacuna y hace click en aplicar, la vacuna se aplica y s
 
 ***
 
+## Caso de uso
+![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-POC.png)
+
+
+***
+
 ### Arquitectura
 
 ![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba%2Bde%2Bconcepto1.png)
