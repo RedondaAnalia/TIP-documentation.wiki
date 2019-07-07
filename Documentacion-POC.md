@@ -14,6 +14,5 @@ El vaterinario elije una vacuna y hace click en aplicar, la vacuna se aplica y s
 ***
 
 ### Arquitectura
-FrontEnd - BackEnd
 
 ![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/DiagramaArquitectura-Prueba%2Bde%2Bconcepto1.png)
