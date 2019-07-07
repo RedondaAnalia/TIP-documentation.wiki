@@ -19,7 +19,7 @@ El vaterinario elije una vacuna y hace click en aplicar, la vacuna se aplica y s
 ### Buscar mascota
 El veterinario puede buscar una mascota ingresando su ID
 ### Ver Mascota
-El veterinario puede ver datos de la mascota, sus historias clinicas y sus aplicaciones(pendientes, por vencer y aplicadas)
+El veterinario puede ver datos de la mascota y sus aplicaciones(pendientes, por vencer y aplicadas)
 ### Aplicar vacuna
 El veterinario puede aplicar una vacuna con la fecha la fecha actual de aplicación
 
