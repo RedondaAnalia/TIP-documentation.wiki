@@ -15,9 +15,10 @@ Un usuario puede agregar amigos
 ### Ver amigo
 Un usuario puede ver su lista de amigos
 ### Ver ubicación mascota
-Un usuario puede ver la ubicación actual de su mascota en un mapa
+El usuario logueado hace click en "mascotas" luego en las 
 ### Alta usuario
-Un usuario puede darse de alta para ingresar al sistema
+El usuario ingresa a la aplicación por primera vez y hace click en el botón de registrarse, entonces se le pide que llene un formulario con un nombre de usuario, email, contraseña y genero. Si los datos ingresados son correctos, vuelve a la página de login con el username del usuario cargado.Ingresa su contraseña. Si los datos que agrego son correctos se lo direcciona a la pagina principal estando logueado.
+
 ![](https://pet-heroes.s3-sa-east-1.amazonaws.com/assets/UML+-+Casos+de+uso+-+Pet+Heroes-Spring+4.png)
 
 ## Arquitectura
